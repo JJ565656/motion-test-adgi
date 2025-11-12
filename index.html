@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Green Morph Blob</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(#defb61, #f1fdbb);
+    }
+
+    .blob {
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle at 30% 30%, #E8FF6A, #C1E11B 40%, #9BB51C 70%, #7A9A0F 100%);
+      border-radius: 60% 40% 50% 70% / 60% 30% 70% 40%;
+      animation:
+  morph 5.5s ease-in-out infinite alternate,
+  spin 18s linear infinite,
+  hue 12s ease-in-out infinite alternate;
+      box-shadow:
+        inset -10px -10px 30px rgba(255, 255, 255, 0.4),
+  inset 10px 10px 20px rgba(34, 85, 20, 0.25),
+  0 0 60px rgba(34, 85, 20, 0.4),
+  0 0 120px rgba(34, 85, 20, 0.25);
+    }
+
+    @keyframes morph {
+      0% {
+        border-radius: 55% 45% 65% 35% / 60% 30% 70% 40%;
+        transform: scale(1);
+      }
+      50% {
+        border-radius: 40% 60% 70% 50% / 50% 70% 30% 60%;
+        transform: scale(1.07);
+      }
+      100% {
+        border-radius: 70% 30% 40% 60% / 40% 50% 80% 50%;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    
+
+   
+  </style>
+</head>
+<body>
+  <div class="blob"></div>
+</body>
+</html>
